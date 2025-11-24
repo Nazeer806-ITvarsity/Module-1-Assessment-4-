@@ -1,0 +1,142 @@
+/* Main heading */
+h2 {
+    text-align: center;
+    color: black;
+    background-color: rgb(234, 255, 2);
+    padding: 10px;
+    border: 2px solid black;
+}
+
+/* Paragraph text */
+p {
+    text-align: center;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    border: none;
+}
+
+/* All table cells */
+th, td {
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+}
+
+/* Table header cells */
+th {
+    text-align: center;
+    background-color: rgb(234, 255, 2);
+    color: black;
+    border: 2px solid black;
+}
+
+/* Rank column header */
+th.rank {
+    width: 60px;
+}
+
+/* Movie name column header */
+th.movie-name {
+    text-align: left;
+}
+
+/* Year column header */
+th.year {
+    width: 120px;
+}
+
+/* IMDB rating column header */
+th.imdb-rating {
+    width: 100px;
+}
+
+/* Rank column cells */
+td.rank {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: 2px solid black;
+    width: 60px;
+}
+
+/* Movie name column cells */
+td.movie-name {
+    text-align: left;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    
+}
+
+/* Year column cells */
+td.year {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: 2px solid black;
+    width: 120px;
+}
+
+/* IMDB rating column cells */
+td.imdb-rating {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    width: 100px;
+}
+
+/* Box office earnings column cells */
+td.box-office-earnings {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border: 2px solid black;
+    white-space: nowrap;
+}
+
+/* Zebra striping - even rows get light gray background */
+table tbody tr:nth-child(even) td {
+    background-color: #828181;
+    color: #000;
+}
+
+/* Row hover effect */
+table tbody tr:hover td {
+    background-color: #06f8d3;
+    color: #000;
+}
+
+/* Movie name links */
+.movie-name a {
+    color: #e0e0e0;
+    text-decoration: none;
+    display: inline;
+}
+
+/* Movie name links on even rows */
+table tbody tr:nth-child(even) .movie-name a {
+    color: #000;
+}
+
+/* Movie name links on hover */
+table tbody tr:hover .movie-name a {
+    color: #000;
+}
+
+/* All links */
+a {
+    color: rgb(234, 255, 2);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(255, 171, 3);
+}
